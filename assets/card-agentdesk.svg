@@ -1,1 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="590" height="220" viewBox="0 0 590 220"><defs><clipPath id="c"><rect width="590" height="220" rx="18"/></clipPath></defs><g clip-path="url(#c)"><rect width="590" height="220" fill="#0D1526"/><rect width="590" height="6" fill="#C6F135"/></g><circle cx="510" cy="62" r="34" fill="none" stroke="#22345E" stroke-width="10"/><circle cx="510" cy="62" r="34" fill="none" stroke="#C6F135" stroke-width="2" stroke-dasharray="6 8" opacity="0.7"></circle><text x="36" y="58" font-family="monospace" font-size="18" font-weight="bold" fill="#C6F135">[VOICE]</text><text x="36" y="116" font-family="Arial,Helvetica,sans-serif" font-size="36" font-weight="900" fill="#F4F6FB">AGENTDESK</text><text x="36" y="156" font-family="Arial,Helvetica,sans-serif" font-size="20" fill="#C6F135">Hindi / Hinglish voice AI agent</text><text x="36" y="190" font-family="monospace" font-size="17" fill="#9AA7C2">Tools · memory · approval gate</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="590" height="220" viewBox="0 0 590 220">
+<style>
+.ring{transform-box:fill-box;transform-origin:center;animation:spin 16s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.halo{transform-box:fill-box;transform-origin:center;animation:halo 3.4s ease-in-out infinite}
+@keyframes halo{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.12);opacity:.55}}
+.topbar{transform-box:fill-box;transform-origin:left center;animation:grow 1.4s ease-out both}
+@keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.fade{animation:fade .9s ease-out both}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@media (prefers-reduced-motion: reduce){*{animation:none !important}}
+</style><defs><clipPath id="c"><rect width="590" height="220" rx="18"/></clipPath></defs><g clip-path="url(#c)"><rect width="590" height="220" fill="#0D1526"/><rect class="topbar" width="590" height="6" fill="#C6F135"/></g><circle class="halo" cx="510" cy="62" r="34" fill="none" stroke="#22345E" stroke-width="10"/><circle cx="510" cy="62" r="34" fill="none" stroke="#C6F135" stroke-width="2" stroke-dasharray="6 8" opacity="0.7" class="ring"/><g class="fade"><text x="36" y="58" font-family="monospace" font-size="18" font-weight="bold" fill="#C6F135">[VOICE]</text><text x="36" y="116" font-family="Arial,Helvetica,sans-serif" font-size="36" font-weight="900" fill="#F4F6FB">AGENTDESK</text><text x="36" y="156" font-family="Arial,Helvetica,sans-serif" font-size="20" fill="#C6F135">Hindi / Hinglish voice AI agent</text><text x="36" y="190" font-family="monospace" font-size="17" fill="#9AA7C2">Tools · memory · approval gate</text></g></svg>
